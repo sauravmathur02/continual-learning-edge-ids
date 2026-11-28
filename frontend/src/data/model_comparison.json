@@ -1,0 +1,42 @@
+[
+  {
+    "Setting": "without_destination_port (76 feats)",
+    "Model": "Model A (Naive Sequential)",
+    "Average Task Accuracy (%)": "80.23 \u00b1 0.74",
+    "Catastrophic Forgetting (%)": "24.04 \u00b1 0.96",
+    "Backward Transfer (BWT %)": "-24.04 \u00b1 0.96",
+    "Global Accuracy (%)": "62.64 \u00b1 0.57",
+    "Global Macro F1": "0.1987 \u00b1 0.0026",
+    "P-value vs Naive (Macro F1)": "-"
+  },
+  {
+    "Setting": "without_destination_port (76 feats)",
+    "Model": "Model B (EWC Sequential)",
+    "Average Task Accuracy (%)": "79.29 \u00b1 2.06",
+    "Catastrophic Forgetting (%)": "23.76 \u00b1 2.21",
+    "Backward Transfer (BWT %)": "-23.76 \u00b1 2.21",
+    "Global Accuracy (%)": "63.43 \u00b1 1.60",
+    "Global Macro F1": "0.2389 \u00b1 0.0293",
+    "P-value vs Naive (Macro F1)": "p = 0.1605 (N.S.)"
+  },
+  {
+    "Setting": "with_destination_port (77 feats, shared partition)",
+    "Model": "Model A (Naive Sequential)",
+    "Average Task Accuracy (%)": "85.10 \u00b1 0.51",
+    "Catastrophic Forgetting (%)": "19.92 \u00b1 0.57",
+    "Backward Transfer (BWT %)": "-19.92 \u00b1 0.57",
+    "Global Accuracy (%)": "66.41 \u00b1 0.39",
+    "Global Macro F1": "0.2479 \u00b1 0.0166",
+    "P-value vs Naive (Macro F1)": "-"
+  },
+  {
+    "Setting": "with_destination_port (77 feats, shared partition)",
+    "Model": "Model B (EWC Sequential)",
+    "Average Task Accuracy (%)": "85.87 \u00b1 0.09",
+    "Catastrophic Forgetting (%)": "17.94 \u00b1 0.59",
+    "Backward Transfer (BWT %)": "-17.94 \u00b1 0.59",
+    "Global Accuracy (%)": "68.98 \u00b1 0.52",
+    "Global Macro F1": "0.2942 \u00b1 0.0351",
+    "P-value vs Naive (Macro F1)": "p = 0.2333 (N.S.)"
+  }
+]

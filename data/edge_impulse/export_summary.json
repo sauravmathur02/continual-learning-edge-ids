@@ -1,0 +1,40 @@
+{
+  "seed": 42,
+  "num_features": 76,
+  "files": {
+    "data\\edge_impulse\\train\\task_1_train.csv": {
+      "rows": 6000,
+      "class_counts": {
+        "benign": 2000,
+        "dos_hulk": 4000
+      }
+    },
+    "data\\edge_impulse\\train\\task_2_train.csv": {
+      "rows": 10000,
+      "class_counts": {
+        "benign": 2000,
+        "ddos": 4000,
+        "portscan": 4000
+      }
+    },
+    "data\\edge_impulse\\train\\task_3_train.csv": {
+      "rows": 10000,
+      "class_counts": {
+        "benign": 2000,
+        "ftp_patator": 4000,
+        "ssh_patator": 4000
+      }
+    },
+    "data\\edge_impulse\\test\\global_test.csv": {
+      "rows": 5500,
+      "class_counts": {
+        "benign": 1500,
+        "ddos": 800,
+        "dos_hulk": 800,
+        "ftp_patator": 800,
+        "portscan": 800,
+        "ssh_patator": 800
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+# Version control
+.git
+.gitignore
+
+# Python virtual environment and caches
+.venv
+venv
+env
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache
+.coverage
+htmlcov
+
+# Node / Frontend local development artifacts
+frontend/node_modules
+frontend/.vite
+frontend/.turbo
+frontend/coverage
+
+# Large raw datasets (cicids2017 raw/processed CSVs - over 880MB)
+data/raw
+data/processed
+data/interim
+
+# Unregistered training checkpoints & tuning runs (only keep real_experiments & scalers)
+models/checkpoints/ewc
+models/checkpoints/naive
+models/checkpoints/seed_*
+models/checkpoints/smoke_test
+models/checkpoints/tuning_*
+models/checkpoints/val_tuning_*
+
+# Documentation, temp logs, OS files
+docs
+logs/*.log
+*.log
+.DS_Store
+Thumbs.db
+

@@ -1,0 +1,35 @@
+{
+  "count_138256": {
+    "value": 138256,
+    "label": "Intra-Chunk Streaming Duplicates",
+    "source": "inspect_raw_cicids2017.py (100,000-row chunk pass)",
+    "breakdown": {
+      "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": 1870,
+      "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": 47775,
+      "Tuesday-WorkingHours.pcap_ISCX.csv": 16647,
+      "Wednesday-workingHours.pcap_ISCX.csv": 71964
+    },
+    "explanation": "Calculated by streaming files in chunks of 100,000 rows. Underestimates true duplicates because identical rows spanning across chunk boundaries were not counted."
+  },
+  "count_180960": {
+    "value": 180960,
+    "label": "Full Within-File Exact Duplicates",
+    "source": "Element-wise exact duplicate check per benchmark file",
+    "breakdown": {
+      "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": 2633,
+      "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": 72353,
+      "Tuesday-WorkingHours.pcap_ISCX.csv": 24065,
+      "Wednesday-workingHours.pcap_ISCX.csv": 81909
+    },
+    "explanation": "Sum of exact duplicate rows computed across each individual benchmark CSV file independently (Wednesday: 81,909; Friday PortScan: 72,353; Friday DDoS: 2,633; Tuesday: 24,065). Captures cross-chunk duplicates within the same file, but ignores duplicates across different days/files."
+  },
+  "count_198928": {
+    "value": 198928,
+    "label": "Global Benchmark Cross-File Exact Duplicates",
+    "source": "Global concatenation of 4 benchmark files filtered for 6 benchmark classes",
+    "total_benchmark_rows": 1629225,
+    "unique_benchmark_rows": 1430297,
+    "cross_file_identical_rows": 17968,
+    "explanation": "Calculated on the unified pool of 1,629,225 benchmark flows across all 6 classes. Includes within-file duplicates (180,960) PLUS 17,968 cross-file duplicates (predominantly identical repeated BENIGN flows appearing across Wednesday, Friday, and Tuesday)."
+  }
+}

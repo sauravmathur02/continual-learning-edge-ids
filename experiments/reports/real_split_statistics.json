@@ -1,0 +1,94 @@
+{
+  "duplicate_stats": {
+    "raw_rows": 1650824,
+    "retained_rows": 1650824,
+    "exact_duplicates_removed": 0,
+    "deduplication_applied": false
+  },
+  "conflicting_label_stats": {
+    "num_conflicting_patterns": 86,
+    "total_affected_flows": 5839
+  },
+  "task_class_counts": {
+    "1": {
+      "BENIGN": 305460,
+      "DoS Hulk": 157564
+    },
+    "2": {
+      "BENIGN": 234683,
+      "PortScan": 109117,
+      "DDoS": 89619
+    },
+    "3": {
+      "BENIGN": 225372,
+      "FTP-Patator": 5743,
+      "SSH-Patator": 4034
+    }
+  },
+  "task_class_proportions": {
+    "1": {
+      "BENIGN": 0.6597,
+      "DoS Hulk": 0.3403
+    },
+    "2": {
+      "BENIGN": 0.5415,
+      "PortScan": 0.2518,
+      "DDoS": 0.2068
+    },
+    "3": {
+      "BENIGN": 0.9584,
+      "FTP-Patator": 0.0244,
+      "SSH-Patator": 0.0172
+    }
+  },
+  "task_splits_summary": {
+    "Task_1": {
+      "train_samples": 463024,
+      "val_samples": 198004,
+      "test_samples": 207350,
+      "class_weights": [
+        0.7579126358032227,
+        1.4693204164505005,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Task_2": {
+      "train_samples": 433419,
+      "val_samples": 213796,
+      "test_samples": 206270,
+      "class_weights": [
+        0.6156091690063477,
+        0.0,
+        1.324019193649292,
+        1.6120799779891968,
+        0.0,
+        0.0
+      ]
+    },
+    "Task_3": {
+      "train_samples": 235149,
+      "val_samples": 166852,
+      "test_samples": 169051,
+      "class_weights": [
+        0.3477938771247864,
+        0.0,
+        0.0,
+        0.0,
+        13.648441314697266,
+        19.43058967590332
+      ]
+    }
+  },
+  "global_test_samples": 248421,
+  "global_test_distribution": {
+    "0": 167125,
+    "1": 40225,
+    "2": 19943,
+    "3": 19202,
+    "4": 1089,
+    "5": 837
+  }
+}

@@ -1,0 +1,63 @@
+Edge Impulse C++ library: cl-ids-cicids2017-cpp-mcu-v1-impulse-#1.zip
+Host: Linux 6.18.58.1-microsoft-standard-WSL2 x86_64, built with APP_CUSTOM=1 (EON compiled, float32)
+Date: 2026-11-17T10:25:14+00:00
+
+=== features_benign.txt  (expected: benign)
+Timing: DSP 8 us, inference 1 ms, anomaly 0 ms
+#Classification predictions:
+  benign: 0.999923
+  ddos: 0.000000
+  dos_hulk: 0.000002
+  ftp_patator: 0.000001
+  portscan: 0.000072
+  ssh_patator: 0.000002
+
+=== features_ddos.txt  (expected: ddos)
+Timing: DSP 4 us, inference 27 us, anomaly 0 ms
+#Classification predictions:
+  benign: 0.000000
+  ddos: 1.000000
+  dos_hulk: 0.000000
+  ftp_patator: 0.000000
+  portscan: 0.000000
+  ssh_patator: 0.000000
+
+=== features_dos_hulk.txt  (expected: dos_hulk)
+Timing: DSP 6 us, inference 26 us, anomaly 0 ms
+#Classification predictions:
+  benign: 0.000735
+  ddos: 0.017059
+  dos_hulk: 0.981901
+  ftp_patator: 0.000089
+  portscan: 0.000205
+  ssh_patator: 0.000011
+
+=== features_ftp_patator.txt  (expected: ftp_patator)
+Timing: DSP 7 us, inference 27 us, anomaly 0 ms
+#Classification predictions:
+  benign: 0.330427
+  ddos: 0.072291
+  dos_hulk: 0.066408
+  ftp_patator: 0.056712
+  portscan: 0.215891
+  ssh_patator: 0.258271
+
+=== features_portscan.txt  (expected: portscan)
+Timing: DSP 11 us, inference 37 us, anomaly 0 ms
+#Classification predictions:
+  benign: 0.031199
+  ddos: 0.021363
+  dos_hulk: 0.914931
+  ftp_patator: 0.002651
+  portscan: 0.029617
+  ssh_patator: 0.000240
+
+=== features_ssh_patator.txt  (expected: ssh_patator)
+Timing: DSP 5 us, inference 27 us, anomaly 0 ms
+#Classification predictions:
+  benign: 0.003229
+  ddos: 0.000161
+  dos_hulk: 0.000003
+  ftp_patator: 0.000169
+  portscan: 0.000024
+  ssh_patator: 0.996414

@@ -1,0 +1,8 @@
+{
+  "features_benign.txt": "benign",
+  "features_dos_hulk.txt": "dos_hulk",
+  "features_portscan.txt": "portscan",
+  "features_ddos.txt": "ddos",
+  "features_ftp_patator.txt": "ftp_patator",
+  "features_ssh_patator.txt": "ssh_patator"
+}

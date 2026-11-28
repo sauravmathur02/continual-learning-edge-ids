@@ -1,0 +1,7 @@
+,Pred_BENIGN,Pred_DoS Hulk,Pred_PortScan,Pred_DDoS,Pred_FTP-Patator,Pred_SSH-Patator
+True_BENIGN,161790,0,1,0,2455,2879
+True_DoS Hulk,26038,44,0,45,1189,12909
+True_PortScan,3612,0,8387,0,0,7944
+True_DDoS,18521,0,0,673,0,8
+True_FTP-Patator,5,0,0,0,1083,1
+True_SSH-Patator,7,0,0,0,2,828

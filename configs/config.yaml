@@ -1,0 +1,86 @@
+# Configuration for Continual Learning Intrusion Detection System (CL-IDS)
+system:
+  seed: 42
+  device: "auto" # "auto", "cuda", or "cpu"
+  num_workers: 0
+  log_level: "INFO"
+
+paths:
+  raw_data_dir: "data/raw"
+  processed_data_dir: "data/processed"
+  samples_dir: "data/samples"
+  checkpoints_dir: "models/checkpoints"
+  scalers_dir: "models/scalers"
+  results_dir: "experiments/results"
+  reports_dir: "experiments/reports"
+
+data:
+  target_column: "Label"
+  chunk_size: 50000
+  test_size: 0.2
+  val_size: 0.1
+  scaler_type: "robust" # "robust", "standard", or "minmax"
+  remove_duplicates: true
+  handle_missing: true
+  handle_infinite: true
+  leakage_columns:
+    - "Flow ID"
+    - "Source IP"
+    - "Source Port"
+    - "Destination IP"
+    - "Timestamp"
+    - "External IP"
+
+continual_learning:
+  tasks:
+    task_1:
+      id: 1
+      name: "DoS Hulk & Benign Traffic"
+      labels:
+        - "BENIGN"
+        - "DoS Hulk"
+    task_2:
+      id: 2
+      name: "Recon & Flooding (PortScan, DDoS)"
+      labels:
+        - "BENIGN"
+        - "PortScan"
+        - "DDoS"
+    task_3:
+      id: 3
+      name: "Brute Force (FTP-Patator, SSH-Patator)"
+      labels:
+        - "BENIGN"
+        - "FTP-Patator"
+        - "SSH-Patator"
+
+  # Unified global label mapping across all continuous tasks
+  global_classes:
+    - "BENIGN"
+    - "DoS Hulk"
+    - "PortScan"
+    - "DDoS"
+    - "FTP-Patator"
+    - "SSH-Patator"
+
+  ewc:
+    lambda_reg: 1000.0
+    fisher_sample_size: 2000
+    empirical_fisher: true
+
+model:
+  hidden_dims: [128, 64, 32]
+  dropout: 0.2
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  batch_size: 128
+  epochs_per_task: 10
+  early_stopping_patience: 3
+
+edge:
+  host: "127.0.0.1"
+  port: 8000
+  inference_device: "cpu"
+  batch_timeout_ms: 50
+  max_batch_size: 64
+

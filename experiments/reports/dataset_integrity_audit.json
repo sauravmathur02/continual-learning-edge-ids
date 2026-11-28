@@ -1,0 +1,141 @@
+{
+  "reconciliation": {
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+      "physical_lines": 225746,
+      "data_rows": 225745,
+      "header_lines": 1
+    },
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+      "physical_lines": 286468,
+      "data_rows": 286467,
+      "header_lines": 1
+    },
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv": {
+      "physical_lines": 191034,
+      "data_rows": 191033,
+      "header_lines": 1
+    },
+    "Monday-WorkingHours.pcap_ISCX.csv": {
+      "physical_lines": 529919,
+      "data_rows": 529918,
+      "header_lines": 1
+    },
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+      "physical_lines": 288603,
+      "data_rows": 288602,
+      "header_lines": 1
+    },
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+      "physical_lines": 170367,
+      "data_rows": 170366,
+      "header_lines": 1
+    },
+    "Tuesday-WorkingHours.pcap_ISCX.csv": {
+      "physical_lines": 445910,
+      "data_rows": 445909,
+      "header_lines": 1
+    },
+    "Wednesday-workingHours.pcap_ISCX.csv": {
+      "physical_lines": 692704,
+      "data_rows": 692703,
+      "header_lines": 1
+    }
+  },
+  "total_physical_lines": 2830751,
+  "total_data_rows": 2830743,
+  "duplicate_by_file_label": {
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+      "total_rows": 225745,
+      "exact_duplicates": 2633,
+      "is_fwd_dup_identical": true,
+      "labels": {
+        "BENIGN": {
+          "count": 97718,
+          "duplicates": 2622,
+          "dup_pct": 2.68
+        },
+        "DDoS": {
+          "count": 128027,
+          "duplicates": 11,
+          "dup_pct": 0.01
+        }
+      }
+    },
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+      "total_rows": 286467,
+      "exact_duplicates": 72353,
+      "is_fwd_dup_identical": true,
+      "labels": {
+        "BENIGN": {
+          "count": 127537,
+          "duplicates": 4242,
+          "dup_pct": 3.33
+        },
+        "PortScan": {
+          "count": 158930,
+          "duplicates": 68111,
+          "dup_pct": 42.86
+        }
+      }
+    },
+    "Tuesday-WorkingHours.pcap_ISCX.csv": {
+      "total_rows": 445909,
+      "exact_duplicates": 24065,
+      "is_fwd_dup_identical": true,
+      "labels": {
+        "BENIGN": {
+          "count": 432074,
+          "duplicates": 19382,
+          "dup_pct": 4.49
+        },
+        "FTP-Patator": {
+          "count": 7938,
+          "duplicates": 2005,
+          "dup_pct": 25.26
+        },
+        "SSH-Patator": {
+          "count": 5897,
+          "duplicates": 2678,
+          "dup_pct": 45.41
+        }
+      }
+    },
+    "Wednesday-workingHours.pcap_ISCX.csv": {
+      "total_rows": 692703,
+      "exact_duplicates": 81909,
+      "is_fwd_dup_identical": true,
+      "labels": {
+        "BENIGN": {
+          "count": 440031,
+          "duplicates": 22996,
+          "dup_pct": 5.23
+        },
+        "DoS GoldenEye": {
+          "count": 10293,
+          "duplicates": 7,
+          "dup_pct": 0.07
+        },
+        "DoS Hulk": {
+          "count": 231073,
+          "duplicates": 58224,
+          "dup_pct": 25.2
+        },
+        "DoS Slowhttptest": {
+          "count": 5499,
+          "duplicates": 271,
+          "dup_pct": 4.93
+        },
+        "DoS slowloris": {
+          "count": 5796,
+          "duplicates": 411,
+          "dup_pct": 7.09
+        },
+        "Heartbleed": {
+          "count": 11,
+          "duplicates": 0,
+          "dup_pct": 0.0
+        }
+      }
+    }
+  }
+}

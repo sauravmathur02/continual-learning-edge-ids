@@ -1,0 +1,105 @@
+{
+  "model": "Model B (EWC Sequential)",
+  "setting": "without_destination_port",
+  "seed": 123,
+  "checkpoint_path": "models\\checkpoints\\real_experiments\\no_port\\seed_123\\model_b\\model_ewc_task_3.pt",
+  "checkpoint_sha256": "7127e7b5de5e6a83e376e1f2e9af4e4ad639708101cb5e520650627e4ae6d32f",
+  "confusion_matrix": [
+    [
+      151355,
+      0,
+      0,
+      0,
+      4742,
+      11028
+    ],
+    [
+      23547,
+      0,
+      0,
+      12772,
+      3845,
+      61
+    ],
+    [
+      205,
+      0,
+      0,
+      0,
+      8840,
+      10898
+    ],
+    [
+      10337,
+      0,
+      0,
+      4430,
+      4427,
+      8
+    ],
+    [
+      5,
+      0,
+      0,
+      0,
+      1081,
+      3
+    ],
+    [
+      9,
+      0,
+      0,
+      0,
+      2,
+      826
+    ]
+  ],
+  "row_sums": [
+    167125,
+    40225,
+    19943,
+    19202,
+    1089,
+    837
+  ],
+  "accuracy": 0.6347772531307739,
+  "macro_f1": 0.21028914156517423,
+  "per_class": {
+    "BENIGN": {
+      "precision": 0.8161146998242189,
+      "recall": 0.9056394913986537,
+      "f1": 0.858549618104106,
+      "support": 167125
+    },
+    "DoS Hulk": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 40225
+    },
+    "PortScan": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 19943
+    },
+    "DDoS": {
+      "precision": 0.25752819439600044,
+      "recall": 0.23070513488178315,
+      "f1": 0.24337984836831117,
+      "support": 19202
+    },
+    "FTP-Patator": {
+      "precision": 0.04712909273226664,
+      "recall": 0.992653810835629,
+      "f1": 0.08998584866394739,
+      "support": 1089
+    },
+    "SSH-Patator": {
+      "precision": 0.036189975464423416,
+      "recall": 0.986857825567503,
+      "f1": 0.0698195342546807,
+      "support": 837
+    }
+  }
+}

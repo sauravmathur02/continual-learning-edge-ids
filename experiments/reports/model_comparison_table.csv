@@ -1,0 +1,5 @@
+Model,Port Included,Average Accuracy (%),Catastrophic Forgetting (%),Backward Transfer (BWT %),Global Accuracy (%),Global Macro F1
+Model A (Naive Sequential),No (76 feats),80.23 ± 0.74,24.04 ± 0.96,-24.04 ± 0.96,62.64 ± 0.57,0.1987 ± 0.0026
+Model B (EWC Sequential),No (76 feats),79.29 ± 2.06,23.76 ± 2.21,-23.76 ± 2.21,63.43 ± 1.60,0.2389 ± 0.0293
+Model A (Naive Sequential),Yes (77 feats),87.38 ± 0.19,17.12 ± 0.47,-17.12 ± 0.47,69.19 ± 0.15,0.3138 ± 0.0469
+Model B (EWC Sequential),Yes (77 feats),86.47 ± 0.50,17.55 ± 1.10,-17.55 ± 1.10,69.04 ± 0.98,0.2450 ± 0.0415

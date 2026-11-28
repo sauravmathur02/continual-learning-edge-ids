@@ -1,0 +1,18 @@
+{
+  "status": "PASSED",
+  "real_flows_evaluated": 6000,
+  "input_dim": 76,
+  "device": "cpu",
+  "model_a": {
+    "time_sec": 1.93,
+    "average_accuracy": 0.5800425677316833,
+    "average_forgetting": 0.5397090062790917,
+    "backward_transfer": -0.5397090062790917
+  },
+  "model_b": {
+    "time_sec": 1.96,
+    "average_accuracy": 0.666870932690531,
+    "average_forgetting": 0.4141349848489582,
+    "backward_transfer": -0.4141349848489582
+  }
+}

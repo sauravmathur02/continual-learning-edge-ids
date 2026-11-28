@@ -1,0 +1,13 @@
+Setting,Class,Class_ID,Total_Pool,Global_Train,Global_Val,Global_Test,Task_1_Train,Task_2_Train,Task_3_Train
+without_destination_port,BENIGN,0,1097360,765515,164720,167125,305460,234683,225372
+without_destination_port,DoS Hulk,1,231073,157564,33284,40225,157564,0,0
+without_destination_port,PortScan,2,158930,109117,29870,19943,0,109117,0
+without_destination_port,DDoS,3,128027,89619,19206,19202,0,89619,0
+without_destination_port,FTP-Patator,4,7938,5743,1106,1089,0,0,5743
+without_destination_port,SSH-Patator,5,5897,4034,1026,837,0,0,4034
+with_destination_port,BENIGN,0,1097360,766387,165462,165511,277193,247329,241865
+with_destination_port,DoS Hulk,1,231073,160290,41118,29665,160290,0,0
+with_destination_port,PortScan,2,158930,111152,23951,23827,0,111152,0
+with_destination_port,DDoS,3,128027,89623,19202,19202,0,89623,0
+with_destination_port,FTP-Patator,4,7938,5810,981,1147,0,0,5810
+with_destination_port,SSH-Patator,5,5897,4188,942,767,0,0,4188

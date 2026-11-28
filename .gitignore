@@ -1,0 +1,39 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch / IDE
+*.pt
+*.pth
+# Keep only the 12 final checkpoints listed in experiments/reports/checkpoint_registry.json
+# (needed by the API and dashboard). All other experiment checkpoints stay local.
+!models/checkpoints/real_experiments/*/seed_*/model_a/model_naive_task_3.pt
+!models/checkpoints/real_experiments/*/seed_*/model_b/model_ewc_task_3.pt
+.vscode/
+.idea/
+
+# Data and Artifacts (Preserve samples, exclude multi-GB raw downloads)
+data/raw/*.csv
+data/processed/*.parquet
+data/processed/*.csv
+!data/samples/*.csv
+
+# Experiments output cache
+experiments/results/*.png
+experiments/results/*.json
+experiments/reports/*.pdf
+
+# Editor / assistant tool settings
+.claude/
+.kiro/
+.agents/
+.pytest_cache/
+
+# OS specific
+.DS_Store
+Thumbs.db
+

@@ -1,0 +1,806 @@
+[
+  {
+    "cid": "no_port_model_a_seed_42",
+    "rel_path": "models/checkpoints/real_experiments/no_port/seed_42/model_a/model_naive_task_3.pt",
+    "size": 267557,
+    "mtime": "2026-11-10 14:06:25",
+    "params": 20838,
+    "tensor_count": 14,
+    "tensor_weights_sha": "e308f1c1c4aa28124a7349198887cd67a0f111d0f208c0a7faa32f50fe4e267c",
+    "file_sha": "efca3d1a216bc59d5f99685ea21e87f3d62765f93858464664c38090b5b45836",
+    "reg_sha": "efca3d1a216bc59d5f99685ea21e87f3d62765f93858464664c38090b5b45836",
+    "reg_match": true,
+    "input_dim": 76,
+    "metadata_keys": [
+      "task_id",
+      "strategy",
+      "lambda_reg",
+      "optimizer_state_dict"
+    ],
+    "tensor_shapes": {
+      "feature_extractor.0.weight": [
+        128,
+        76
+      ],
+      "feature_extractor.0.bias": [
+        128
+      ],
+      "feature_extractor.1.weight": [
+        128
+      ],
+      "feature_extractor.1.bias": [
+        128
+      ],
+      "feature_extractor.4.weight": [
+        64,
+        128
+      ],
+      "feature_extractor.4.bias": [
+        64
+      ],
+      "feature_extractor.5.weight": [
+        64
+      ],
+      "feature_extractor.5.bias": [
+        64
+      ],
+      "feature_extractor.8.weight": [
+        32,
+        64
+      ],
+      "feature_extractor.8.bias": [
+        32
+      ],
+      "feature_extractor.9.weight": [
+        32
+      ],
+      "feature_extractor.9.bias": [
+        32
+      ],
+      "classifier.weight": [
+        6,
+        32
+      ],
+      "classifier.bias": [
+        6
+      ]
+    }
+  },
+  {
+    "cid": "no_port_model_b_seed_42",
+    "rel_path": "models/checkpoints/real_experiments/no_port/seed_42/model_b/model_ewc_task_3.pt",
+    "size": 267433,
+    "mtime": "2026-11-10 14:08:48",
+    "params": 20838,
+    "tensor_count": 14,
+    "tensor_weights_sha": "6ef5d8e57e190455a5d61efb5b2b589d44293907fdba8678f71b0dea8ed1429b",
+    "file_sha": "de9e9fe0dd55b0dcecd11f8e6a73b4488566fa91243a0d1a79da77661dadc18c",
+    "reg_sha": "de9e9fe0dd55b0dcecd11f8e6a73b4488566fa91243a0d1a79da77661dadc18c",
+    "reg_match": true,
+    "input_dim": 76,
+    "metadata_keys": [
+      "task_id",
+      "strategy",
+      "lambda_reg",
+      "optimizer_state_dict"
+    ],
+    "tensor_shapes": {
+      "feature_extractor.0.weight": [
+        128,
+        76
+      ],
+      "feature_extractor.0.bias": [
+        128
+      ],
+      "feature_extractor.1.weight": [
+        128
+      ],
+      "feature_extractor.1.bias": [
+        128
+      ],
+      "feature_extractor.4.weight": [
+        64,
+        128
+      ],
+      "feature_extractor.4.bias": [
+        64
+      ],
+      "feature_extractor.5.weight": [
+        64
+      ],
+      "feature_extractor.5.bias": [
+        64
+      ],
+      "feature_extractor.8.weight": [
+        32,
+        64
+      ],
+      "feature_extractor.8.bias": [
+        32
+      ],
+      "feature_extractor.9.weight": [
+        32
+      ],
+      "feature_extractor.9.bias": [
+        32
+      ],
+      "classifier.weight": [
+        6,
+        32
+      ],
+      "classifier.bias": [
+        6
+      ]
+    }
+  },
+  {
+    "cid": "no_port_model_a_seed_123",
+    "rel_path": "models/checkpoints/real_experiments/no_port/seed_123/model_a/model_naive_task_3.pt",
+    "size": 267557,
+    "mtime": "2026-11-10 14:10:55",
+    "params": 20838,
+    "tensor_count": 14,
+    "tensor_weights_sha": "e50f1753c7653d19f5b17fee3ab114fa2bd263c42958f1ac61905693083ee9dd",
+    "file_sha": "c3e07d58d5cee844580546f7c625e440d8e647a21f3378fab6a66f54554e2157",
+    "reg_sha": "c3e07d58d5cee844580546f7c625e440d8e647a21f3378fab6a66f54554e2157",
+    "reg_match": true,
+    "input_dim": 76,
+    "metadata_keys": [
+      "task_id",
+      "strategy",
+      "lambda_reg",
+      "optimizer_state_dict"
+    ],
+    "tensor_shapes": {
+      "feature_extractor.0.weight": [
+        128,
+        76
+      ],
+      "feature_extractor.0.bias": [
+        128
+      ],
+      "feature_extractor.1.weight": [
+        128
+      ],
+      "feature_extractor.1.bias": [
+        128
+      ],
+      "feature_extractor.4.weight": [
+        64,
+        128
+      ],
+      "feature_extractor.4.bias": [
+        64
+      ],
+      "feature_extractor.5.weight": [
+        64
+      ],
+      "feature_extractor.5.bias": [
+        64
+      ],
+      "feature_extractor.8.weight": [
+        32,
+        64
+      ],
+      "feature_extractor.8.bias": [
+        32
+      ],
+      "feature_extractor.9.weight": [
+        32
+      ],
+      "feature_extractor.9.bias": [
+        32
+      ],
+      "classifier.weight": [
+        6,
+        32
+      ],
+      "classifier.bias": [
+        6
+      ]
+    }
+  },
+  {
+    "cid": "no_port_model_b_seed_123",
+    "rel_path": "models/checkpoints/real_experiments/no_port/seed_123/model_b/model_ewc_task_3.pt",
+    "size": 267433,
+    "mtime": "2026-11-10 14:13:14",
+    "params": 20838,
+    "tensor_count": 14,
+    "tensor_weights_sha": "580aee729134b7f232915103f905bede8745698133e1aee899e445ac3e881eef",
+    "file_sha": "7127e7b5de5e6a83e376e1f2e9af4e4ad639708101cb5e520650627e4ae6d32f",
+    "reg_sha": "7127e7b5de5e6a83e376e1f2e9af4e4ad639708101cb5e520650627e4ae6d32f",
+    "reg_match": true,
+    "input_dim": 76,
+    "metadata_keys": [
+      "task_id",
+      "strategy",
+      "lambda_reg",
+      "optimizer_state_dict"
+    ],
+    "tensor_shapes": {
+      "feature_extractor.0.weight": [
+        128,
+        76
+      ],
+      "feature_extractor.0.bias": [
+        128
+      ],
+      "feature_extractor.1.weight": [
+        128
+      ],
+      "feature_extractor.1.bias": [
+        128
+      ],
+      "feature_extractor.4.weight": [
+        64,
+        128
+      ],
+      "feature_extractor.4.bias": [
+        64
+      ],
+      "feature_extractor.5.weight": [
+        64
+      ],
+      "feature_extractor.5.bias": [
+        64
+      ],
+      "feature_extractor.8.weight": [
+        32,
+        64
+      ],
+      "feature_extractor.8.bias": [
+        32
+      ],
+      "feature_extractor.9.weight": [
+        32
+      ],
+      "feature_extractor.9.bias": [
+        32
+      ],
+      "classifier.weight": [
+        6,
+        32
+      ],
+      "classifier.bias": [
+        6
+      ]
+    }
+  },
+  {
+    "cid": "no_port_model_a_seed_999",
+    "rel_path": "models/checkpoints/real_experiments/no_port/seed_999/model_a/model_naive_task_3.pt",
+    "size": 267557,
+    "mtime": "2026-11-10 14:15:09",
+    "params": 20838,
+    "tensor_count": 14,
+    "tensor_weights_sha": "03e92dc7c9b6959d6c05ab300c0b6a5a35a9c0032ad079365597364816835a2b",
+    "file_sha": "1abcd544338f790893cc23ca5a3c45c95feddcb06f36e3728b3c5c6e43d24175",
+    "reg_sha": "1abcd544338f790893cc23ca5a3c45c95feddcb06f36e3728b3c5c6e43d24175",
+    "reg_match": true,
+    "input_dim": 76,
+    "metadata_keys": [
+      "task_id",
+      "strategy",
+      "lambda_reg",
+      "optimizer_state_dict"
+    ],
+    "tensor_shapes": {
+      "feature_extractor.0.weight": [
+        128,
+        76
+      ],
+      "feature_extractor.0.bias": [
+        128
+      ],
+      "feature_extractor.1.weight": [
+        128
+      ],
+      "feature_extractor.1.bias": [
+        128
+      ],
+      "feature_extractor.4.weight": [
+        64,
+        128
+      ],
+      "feature_extractor.4.bias": [
+        64
+      ],
+      "feature_extractor.5.weight": [
+        64
+      ],
+      "feature_extractor.5.bias": [
+        64
+      ],
+      "feature_extractor.8.weight": [
+        32,
+        64
+      ],
+      "feature_extractor.8.bias": [
+        32
+      ],
+      "feature_extractor.9.weight": [
+        32
+      ],
+      "feature_extractor.9.bias": [
+        32
+      ],
+      "classifier.weight": [
+        6,
+        32
+      ],
+      "classifier.bias": [
+        6
+      ]
+    }
+  },
+  {
+    "cid": "no_port_model_b_seed_999",
+    "rel_path": "models/checkpoints/real_experiments/no_port/seed_999/model_b/model_ewc_task_3.pt",
+    "size": 267433,
+    "mtime": "2026-11-10 14:17:20",
+    "params": 20838,
+    "tensor_count": 14,
+    "tensor_weights_sha": "ddf2500f3dc967d45a0387537bcb98e424cd3cd7daba9ce15de37e1a5d5ea25b",
+    "file_sha": "c2d02314a36b348a5e5e4d57f9f5ff6590645dec140355a4985e2747ef6e2a53",
+    "reg_sha": "c2d02314a36b348a5e5e4d57f9f5ff6590645dec140355a4985e2747ef6e2a53",
+    "reg_match": true,
+    "input_dim": 76,
+    "metadata_keys": [
+      "task_id",
+      "strategy",
+      "lambda_reg",
+      "optimizer_state_dict"
+    ],
+    "tensor_shapes": {
+      "feature_extractor.0.weight": [
+        128,
+        76
+      ],
+      "feature_extractor.0.bias": [
+        128
+      ],
+      "feature_extractor.1.weight": [
+        128
+      ],
+      "feature_extractor.1.bias": [
+        128
+      ],
+      "feature_extractor.4.weight": [
+        64,
+        128
+      ],
+      "feature_extractor.4.bias": [
+        64
+      ],
+      "feature_extractor.5.weight": [
+        64
+      ],
+      "feature_extractor.5.bias": [
+        64
+      ],
+      "feature_extractor.8.weight": [
+        32,
+        64
+      ],
+      "feature_extractor.8.bias": [
+        32
+      ],
+      "feature_extractor.9.weight": [
+        32
+      ],
+      "feature_extractor.9.bias": [
+        32
+      ],
+      "classifier.weight": [
+        6,
+        32
+      ],
+      "classifier.bias": [
+        6
+      ]
+    }
+  },
+  {
+    "cid": "with_port_model_a_seed_42",
+    "rel_path": "models/checkpoints/real_experiments/with_port/seed_42/model_a/model_naive_task_3.pt",
+    "size": 269093,
+    "mtime": "2026-11-10 17:09:43",
+    "params": 20966,
+    "tensor_count": 14,
+    "tensor_weights_sha": "a14969db09a8548942382294db0b81d9294bfc5676461119f6b7781c2cebf491",
+    "file_sha": "eb2741723876a8d61ef684cc4355b8bff30f98071e0d001afa281068421c0bda",
+    "reg_sha": "eb2741723876a8d61ef684cc4355b8bff30f98071e0d001afa281068421c0bda",
+    "reg_match": true,
+    "input_dim": 77,
+    "metadata_keys": [
+      "task_id",
+      "strategy",
+      "lambda_reg",
+      "optimizer_state_dict"
+    ],
+    "tensor_shapes": {
+      "feature_extractor.0.weight": [
+        128,
+        77
+      ],
+      "feature_extractor.0.bias": [
+        128
+      ],
+      "feature_extractor.1.weight": [
+        128
+      ],
+      "feature_extractor.1.bias": [
+        128
+      ],
+      "feature_extractor.4.weight": [
+        64,
+        128
+      ],
+      "feature_extractor.4.bias": [
+        64
+      ],
+      "feature_extractor.5.weight": [
+        64
+      ],
+      "feature_extractor.5.bias": [
+        64
+      ],
+      "feature_extractor.8.weight": [
+        32,
+        64
+      ],
+      "feature_extractor.8.bias": [
+        32
+      ],
+      "feature_extractor.9.weight": [
+        32
+      ],
+      "feature_extractor.9.bias": [
+        32
+      ],
+      "classifier.weight": [
+        6,
+        32
+      ],
+      "classifier.bias": [
+        6
+      ]
+    }
+  },
+  {
+    "cid": "with_port_model_b_seed_42",
+    "rel_path": "models/checkpoints/real_experiments/with_port/seed_42/model_b/model_ewc_task_3.pt",
+    "size": 268969,
+    "mtime": "2026-11-10 17:16:21",
+    "params": 20966,
+    "tensor_count": 14,
+    "tensor_weights_sha": "3e832d02adb045461244570c79604a15077564315a6d7bbb1ffca9b4a266baad",
+    "file_sha": "6acab7f77f1b705edb5ddcb85d88cc25d3c8e47c49e02fcab8b139b97d6f3cc3",
+    "reg_sha": "6acab7f77f1b705edb5ddcb85d88cc25d3c8e47c49e02fcab8b139b97d6f3cc3",
+    "reg_match": true,
+    "input_dim": 77,
+    "metadata_keys": [
+      "task_id",
+      "strategy",
+      "lambda_reg",
+      "optimizer_state_dict"
+    ],
+    "tensor_shapes": {
+      "feature_extractor.0.weight": [
+        128,
+        77
+      ],
+      "feature_extractor.0.bias": [
+        128
+      ],
+      "feature_extractor.1.weight": [
+        128
+      ],
+      "feature_extractor.1.bias": [
+        128
+      ],
+      "feature_extractor.4.weight": [
+        64,
+        128
+      ],
+      "feature_extractor.4.bias": [
+        64
+      ],
+      "feature_extractor.5.weight": [
+        64
+      ],
+      "feature_extractor.5.bias": [
+        64
+      ],
+      "feature_extractor.8.weight": [
+        32,
+        64
+      ],
+      "feature_extractor.8.bias": [
+        32
+      ],
+      "feature_extractor.9.weight": [
+        32
+      ],
+      "feature_extractor.9.bias": [
+        32
+      ],
+      "classifier.weight": [
+        6,
+        32
+      ],
+      "classifier.bias": [
+        6
+      ]
+    }
+  },
+  {
+    "cid": "with_port_model_a_seed_123",
+    "rel_path": "models/checkpoints/real_experiments/with_port/seed_123/model_a/model_naive_task_3.pt",
+    "size": 269093,
+    "mtime": "2026-11-10 17:21:48",
+    "params": 20966,
+    "tensor_count": 14,
+    "tensor_weights_sha": "69a8a19eb037e5e7a311b30b241d62d025b7c8738dbdb6e62d495b132a212b9f",
+    "file_sha": "d95baecb16fa3190f5e46e826ad0b00cac293855792260898e0ca1af5e00d437",
+    "reg_sha": "d95baecb16fa3190f5e46e826ad0b00cac293855792260898e0ca1af5e00d437",
+    "reg_match": true,
+    "input_dim": 77,
+    "metadata_keys": [
+      "task_id",
+      "strategy",
+      "lambda_reg",
+      "optimizer_state_dict"
+    ],
+    "tensor_shapes": {
+      "feature_extractor.0.weight": [
+        128,
+        77
+      ],
+      "feature_extractor.0.bias": [
+        128
+      ],
+      "feature_extractor.1.weight": [
+        128
+      ],
+      "feature_extractor.1.bias": [
+        128
+      ],
+      "feature_extractor.4.weight": [
+        64,
+        128
+      ],
+      "feature_extractor.4.bias": [
+        64
+      ],
+      "feature_extractor.5.weight": [
+        64
+      ],
+      "feature_extractor.5.bias": [
+        64
+      ],
+      "feature_extractor.8.weight": [
+        32,
+        64
+      ],
+      "feature_extractor.8.bias": [
+        32
+      ],
+      "feature_extractor.9.weight": [
+        32
+      ],
+      "feature_extractor.9.bias": [
+        32
+      ],
+      "classifier.weight": [
+        6,
+        32
+      ],
+      "classifier.bias": [
+        6
+      ]
+    }
+  },
+  {
+    "cid": "with_port_model_b_seed_123",
+    "rel_path": "models/checkpoints/real_experiments/with_port/seed_123/model_b/model_ewc_task_3.pt",
+    "size": 268969,
+    "mtime": "2026-11-10 17:25:35",
+    "params": 20966,
+    "tensor_count": 14,
+    "tensor_weights_sha": "210c807c04ff4e3ae50f8d648df89d5500586296cab82c8e77ff027291293297",
+    "file_sha": "a3ed7f55c0a350c2bff99c88993cd1c50dd39c49c9e365764f63c548108e9c41",
+    "reg_sha": "a3ed7f55c0a350c2bff99c88993cd1c50dd39c49c9e365764f63c548108e9c41",
+    "reg_match": true,
+    "input_dim": 77,
+    "metadata_keys": [
+      "task_id",
+      "strategy",
+      "lambda_reg",
+      "optimizer_state_dict"
+    ],
+    "tensor_shapes": {
+      "feature_extractor.0.weight": [
+        128,
+        77
+      ],
+      "feature_extractor.0.bias": [
+        128
+      ],
+      "feature_extractor.1.weight": [
+        128
+      ],
+      "feature_extractor.1.bias": [
+        128
+      ],
+      "feature_extractor.4.weight": [
+        64,
+        128
+      ],
+      "feature_extractor.4.bias": [
+        64
+      ],
+      "feature_extractor.5.weight": [
+        64
+      ],
+      "feature_extractor.5.bias": [
+        64
+      ],
+      "feature_extractor.8.weight": [
+        32,
+        64
+      ],
+      "feature_extractor.8.bias": [
+        32
+      ],
+      "feature_extractor.9.weight": [
+        32
+      ],
+      "feature_extractor.9.bias": [
+        32
+      ],
+      "classifier.weight": [
+        6,
+        32
+      ],
+      "classifier.bias": [
+        6
+      ]
+    }
+  },
+  {
+    "cid": "with_port_model_a_seed_999",
+    "rel_path": "models/checkpoints/real_experiments/with_port/seed_999/model_a/model_naive_task_3.pt",
+    "size": 269093,
+    "mtime": "2026-11-10 17:28:43",
+    "params": 20966,
+    "tensor_count": 14,
+    "tensor_weights_sha": "b0883ad57e6b661cbb6af51344044074ed2da6fd763a4a09a38fe191fc1b3aad",
+    "file_sha": "3dfb6f74f867ccf8af825ea73f8981b8a684d7db1f734b9bae664018eb8737a1",
+    "reg_sha": "3dfb6f74f867ccf8af825ea73f8981b8a684d7db1f734b9bae664018eb8737a1",
+    "reg_match": true,
+    "input_dim": 77,
+    "metadata_keys": [
+      "task_id",
+      "strategy",
+      "lambda_reg",
+      "optimizer_state_dict"
+    ],
+    "tensor_shapes": {
+      "feature_extractor.0.weight": [
+        128,
+        77
+      ],
+      "feature_extractor.0.bias": [
+        128
+      ],
+      "feature_extractor.1.weight": [
+        128
+      ],
+      "feature_extractor.1.bias": [
+        128
+      ],
+      "feature_extractor.4.weight": [
+        64,
+        128
+      ],
+      "feature_extractor.4.bias": [
+        64
+      ],
+      "feature_extractor.5.weight": [
+        64
+      ],
+      "feature_extractor.5.bias": [
+        64
+      ],
+      "feature_extractor.8.weight": [
+        32,
+        64
+      ],
+      "feature_extractor.8.bias": [
+        32
+      ],
+      "feature_extractor.9.weight": [
+        32
+      ],
+      "feature_extractor.9.bias": [
+        32
+      ],
+      "classifier.weight": [
+        6,
+        32
+      ],
+      "classifier.bias": [
+        6
+      ]
+    }
+  },
+  {
+    "cid": "with_port_model_b_seed_999",
+    "rel_path": "models/checkpoints/real_experiments/with_port/seed_999/model_b/model_ewc_task_3.pt",
+    "size": 268969,
+    "mtime": "2026-11-10 17:31:14",
+    "params": 20966,
+    "tensor_count": 14,
+    "tensor_weights_sha": "0cccb56d587c48a4cea6690001ab1710d5dd641632ccc4d17ebc5709b679cbb6",
+    "file_sha": "b878316e6b77afe22d6a097d05020082f967e8dfad996e2ceb64a78fa502f9df",
+    "reg_sha": "b878316e6b77afe22d6a097d05020082f967e8dfad996e2ceb64a78fa502f9df",
+    "reg_match": true,
+    "input_dim": 77,
+    "metadata_keys": [
+      "task_id",
+      "strategy",
+      "lambda_reg",
+      "optimizer_state_dict"
+    ],
+    "tensor_shapes": {
+      "feature_extractor.0.weight": [
+        128,
+        77
+      ],
+      "feature_extractor.0.bias": [
+        128
+      ],
+      "feature_extractor.1.weight": [
+        128
+      ],
+      "feature_extractor.1.bias": [
+        128
+      ],
+      "feature_extractor.4.weight": [
+        64,
+        128
+      ],
+      "feature_extractor.4.bias": [
+        64
+      ],
+      "feature_extractor.5.weight": [
+        64
+      ],
+      "feature_extractor.5.bias": [
+        64
+      ],
+      "feature_extractor.8.weight": [
+        32,
+        64
+      ],
+      "feature_extractor.8.bias": [
+        32
+      ],
+      "feature_extractor.9.weight": [
+        32
+      ],
+      "feature_extractor.9.bias": [
+        32
+      ],
+      "classifier.weight": [
+        6,
+        32
+      ],
+      "classifier.bias": [
+        6
+      ]
+    }
+  }
+]
